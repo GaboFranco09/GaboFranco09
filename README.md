@@ -81,4 +81,5 @@ Spanish (native) · French (B2) · English (B1+, IELTS planned)
 
 ## Contact
 
-[LinkedIn](www.linkedin.com/in/gabriel-eduardo-franco-obando)
+[LinkedIn](https://www.linkedin.com/in/gabriel-eduardo-franco-obando)
+Email: gabriel.franco.e@proton.me
